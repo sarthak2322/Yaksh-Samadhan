@@ -1,0 +1,7 @@
+{
+  "zones": ["Agra", "Bareilly", "Gorakhpur", "Kanpur", "Lucknow", "Meerut", "Prayagraj", "Varanasi"],
+  "statuses": ["Open", "In Progress", "On Hold", "Need Info", "Completed", "Won't Fix"],
+  "severities": ["Low", "Medium", "High", "Critical"],
+  "priorities": ["—", "Low", "Medium", "High", "Urgent"],
+  "modules": ["Dashboard", "Case Management", "CCTNS Integration", "Analytics/Reports", "Login/Access", "Maps", "Other"]
+}
